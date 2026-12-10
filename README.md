@@ -124,4 +124,6 @@ Each message type handler in `webhook-handler.ts` has a placeholder comment. Rep
 
 ## Author
 
-**Gabriel Tavares** — [AtendIA Tec](https://atendiatec.com.br)
+**Gabriel Tavares** — independent penetration tester and security researcher. Web, API and multi-tenant SaaS pentest: [gabrielsec.com](https://gabrielsec.com) · [AtendIA Tec](https://atendiatec.com.br)
+
+Related writeup (in Portuguese): [HMAC sem timestamp ainda é replay attack](https://gabrielsec.com/writeups/webhook-hmac-replay.html)
